@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+*.zip binary
+*.npy binary
+*.npz binary
+*.keras binary
+*.joblib binary
+*.pptx binary

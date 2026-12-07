@@ -1,0 +1,7 @@
+{
+  "representation": "BERT",
+  "modele": "bert-base-uncased",
+  "nb_caracteristiques": 768,
+  "temps_extraction_s": 813.274,
+  "appareil": "cpu"
+}

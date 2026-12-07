@@ -1,0 +1,19 @@
+# Fichiers créés par les notebooks (on peut les recréer en exécutant les notebooks)
+donnees/preparees/
+donnees/caracteristiques/
+modeles/
+
+# Documents du cours et énoncé de la professeure
+consignes/
+ressources_cours/
+
+# Python et Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# Éditeur et système
+.vscode/
+desktop.ini
+Thumbs.db
+.DS_Store
+~$*

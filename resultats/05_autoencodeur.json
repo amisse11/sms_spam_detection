@@ -1,0 +1,9 @@
+{
+  "representation": "Autoencodeur",
+  "nb_caracteristiques": 32,
+  "nb_epoques": 30,
+  "meilleure_epoque": 20,
+  "mse_test": 0.4165,
+  "temps_entrainement_s": 37.715,
+  "temps_encodage_s": 0.568
+}
